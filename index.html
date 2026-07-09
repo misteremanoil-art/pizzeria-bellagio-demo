@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bellagio Pizzeria — artisan pizza, delivery and dine-in template." />
+  <title>Bellagio Pizzeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="#hero" class="logo" aria-label="Bellagio Pizzeria home">
+      <span class="logo-text">Bellagio</span>
+      <span class="logo-sub">Pizzeria Template</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="overlay-menu">
+      <span class="nav-toggle-text">Menu</span>
+      <span class="hamburger-lines" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<nav id="overlay-menu" class="nav-overlay" aria-hidden="true" aria-label="Main menu">
+  <div class="overlay-backdrop" aria-hidden="true"></div>
+  <div class="overlay-inner">
+    <div class="overlay-content">
+      <ul class="overlay-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="overlay-actions">
+        <a href="tel:0767433043" class="btn btn-primary btn-large">
+          <img src="assets/icons/phone.svg" alt="" aria-hidden="true" width="20" height="20" />
+          Order: 0767 433 043
+        </a>
+        <a href="https://wa.me/40767433043" class="btn btn-whatsapp btn-large" target="_blank" rel="noopener noreferrer">
+          <img src="assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="20" height="20" />
+          WhatsApp
+        </a>
+        <a href="https://www.facebook.com/pages/Pizzeria-Bellagio-Barlad/313399862189279" class="btn btn-outline btn-large" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+  <section id="hero" class="hero" aria-label="Hero section">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-bg-circles">
+        <div class="hbc hbc-1"></div>
+        <div class="hbc hbc-2"></div>
+        <div class="hbc hbc-3"></div>
+      </div>
+      <div class="hero-bg-elements">
+        <span class="bg-el bg-pizza bg-el-1"></span>
+        <span class="bg-el bg-basil bg-el-2"></span>
+        <span class="bg-el bg-cheese bg-el-3"></span>
+        <span class="bg-el bg-flame bg-el-4"></span>
+        <span class="bg-el bg-slice bg-el-5"></span>
+        <span class="bg-el bg-basil bg-el-6"></span>
+        <span class="bg-el bg-cheese bg-el-7"></span>
+        <span class="bg-el bg-pizza bg-el-8"></span>
+        <span class="bg-el bg-flame bg-el-9"></span>
+        <span class="bg-el bg-slice bg-el-10"></span>
+        <span class="bg-line bg-line-1"></span>
+        <span class="bg-line bg-line-2"></span>
+        <span class="bg-line bg-line-3"></span>
+      </div>
+    </div>
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Delivery available &bull; Open daily 10:00&ndash;23:00</p>
+        <h1>Pizza worth <em>the wait.</em></h1>
+        <p class="hero-sub">Fresh dough every morning, quality ingredients, and an Italian-inspired flavor &mdash; ready for your guests.</p>
+        <div class="hero-actions">
+          <a href="tel:0767433043" class="hero-menu-link hero-call-link">
+            Order now
+          </a>
+          <a href="#menu" class="hero-menu-link">
+            View menu
+          </a>
+        </div>
+      </div>
+      <div class="hero-pizza-3d" aria-hidden="true">
+        <div class="oven-ui">
+          <div class="oven-dome">
+            <div class="oven-bricks">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="oven-mouth">
+              <div class="oven-fire">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <div class="oven-base"></div>
+        </div>
+        <div class="hero-pizza-row">
+          <div class="pizza-plate">
+            <svg class="pizza-spin" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="98" fill="#5a3200" opacity=".3"/>
+              <circle cx="100" cy="100" r="96" fill="#8B5E0A"/>
+              <circle cx="100" cy="100" r="90" fill="#D4840E"/>
+              <circle cx="100" cy="100" r="85" fill="#E8A020"/>
+              <circle cx="100" cy="100" r="76" fill="#D85A3A"/>
+              <circle cx="100" cy="58"  r="10" fill="white" opacity=".92"/>
+              <circle cx="132" cy="72"  r="9"  fill="white" opacity=".88"/>
+              <circle cx="142" cy="102" r="10" fill="white" opacity=".92"/>
+              <circle cx="130" cy="132" r="9"  fill="white" opacity=".88"/>
+              <circle cx="100" cy="144" r="10" fill="white" opacity=".92"/>
+              <circle cx="70"  cy="132" r="9"  fill="white" opacity=".88"/>
+              <circle cx="58"  cy="102" r="10" fill="white" opacity=".92"/>
+              <circle cx="68"  cy="72"  r="9"  fill="white" opacity=".88"/>
+              <ellipse cx="116" cy="62" rx="6" ry="11" fill="#27AE60" transform="rotate(30 116 62)"/>
+              <ellipse cx="140" cy="86" rx="6" ry="10" fill="#2ECC71" transform="rotate(80 140 86)"/>
+              <ellipse cx="136" cy="118" rx="6" ry="11" fill="#27AE60" transform="rotate(130 136 118)"/>
+              <ellipse cx="84"  cy="140" rx="6" ry="10" fill="#2ECC71" transform="rotate(200 84 140)"/>
+              <ellipse cx="62"  cy="116" rx="6" ry="11" fill="#27AE60" transform="rotate(260 62 116)"/>
+              <ellipse cx="66"  cy="84"  rx="6" ry="10" fill="#2ECC71" transform="rotate(310 66 84)"/>
+              <ellipse cx="78" cy="72" rx="18" ry="10" fill="white" opacity=".08" transform="rotate(-30 78 72)"/>
+            </svg>
+          </div>
+          <div class="pizza-plate pizza-mini">
+            <svg class="pizza-spin pizza-spin-slow" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="88" fill="#E8960F"/><circle cx="100" cy="100" r="74" fill="#F6D56B"/>
+              <circle cx="78" cy="78" r="10" fill="#D85A3A"/><circle cx="124" cy="82" r="9" fill="#D85A3A"/><circle cx="132" cy="126" r="10" fill="#D85A3A"/><circle cx="74" cy="128" r="9" fill="#D85A3A"/>
+              <circle cx="102" cy="104" r="12" fill="white" opacity=".9"/><ellipse cx="112" cy="64" rx="6" ry="11" fill="#27AE60" transform="rotate(25 112 64)"/><ellipse cx="68" cy="106" rx="6" ry="10" fill="#2ECC71" transform="rotate(-30 68 106)"/>
+            </svg>
+          </div>
+          <div class="pizza-plate pizza-mini">
+            <svg class="pizza-spin pizza-spin-reverse" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="88" fill="#D4840E"/><circle cx="100" cy="100" r="75" fill="#D85A3A"/>
+              <circle cx="78" cy="78" r="9" fill="#922B21"/><circle cx="122" cy="78" r="10" fill="#A93B2C"/><circle cx="136" cy="112" r="9" fill="#922B21"/><circle cx="104" cy="138" r="10" fill="#A93B2C"/><circle cx="66" cy="120" r="9" fill="#922B21"/>
+              <circle cx="100" cy="100" r="7" fill="#E67E22"/><circle cx="118" cy="112" r="6" fill="#E67E22"/><circle cx="84" cy="104" r="6" fill="#E67E22"/>
+            </svg>
+          </div>
+          <div class="pizza-plate pizza-mini">
+            <svg class="pizza-spin pizza-spin-slow" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="88" fill="#E8960F"/><circle cx="100" cy="100" r="74" fill="#FFF8DC"/>
+              <path d="M100 100 L100 26 A74 74 0 0 1 174 100 Z" fill="#F9E4B7"/><path d="M100 100 L174 100 A74 74 0 0 1 100 174 Z" fill="#F0C060"/><path d="M100 100 L100 174 A74 74 0 0 1 26 100 Z" fill="#E8A030"/><path d="M100 100 L26 100 A74 74 0 0 1 100 26 Z" fill="#FAFAD2"/>
+              <line x1="100" y1="28" x2="100" y2="172" stroke="#D4840E" stroke-width="3"/><line x1="28" y1="100" x2="172" y2="100" stroke="#D4840E" stroke-width="3"/><circle cx="100" cy="100" r="7" fill="#D4840E"/>
+            </svg>
+          </div>
+        </div>
+        <div class="pizza-shadow" aria-hidden="true"></div>
+        <!-- Floating ingredients -->
+        <div class="float-ing fi-1">🧀</div>
+        <div class="float-ing fi-2">🌿</div>
+        <div class="float-ing fi-3">🍅</div>
+        <div class="float-ing fi-4">🌶️</div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+  <section id="menu" class="section menu-section" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="demo-notice" role="note">⚠️ Demo menu &mdash; final prices should be confirmed by the restaurant.</div>
+      <h2 id="menu-title" class="section-title">House favorites</h2>
+      <p class="section-subtitle">Prepared daily with fresh ingredients.</p>
+      <div class="menu-grid">
+        <article class="menu-item" aria-label="Pizza Margherita">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Margherita"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><circle cx="100" cy="100" r="73" fill="#D85A3A"/><circle cx="100" cy="62" r="9" fill="white" opacity=".9"/><circle cx="130" cy="76" r="8" fill="white" opacity=".85"/><circle cx="138" cy="108" r="9" fill="white" opacity=".9"/><circle cx="120" cy="134" r="8" fill="white" opacity=".85"/><circle cx="88" cy="138" r="9" fill="white" opacity=".9"/><circle cx="63" cy="122" r="8" fill="white" opacity=".85"/><circle cx="60" cy="90" r="9" fill="white" opacity=".9"/><circle cx="76" cy="66" r="7" fill="white" opacity=".8"/><ellipse cx="100" cy="58" rx="5" ry="9" fill="#27AE60" transform="rotate(-20 100 58)"/><ellipse cx="128" cy="72" rx="5" ry="9" fill="#2ECC71" transform="rotate(30 128 72)"/><ellipse cx="136" cy="112" rx="5" ry="8" fill="#27AE60" transform="rotate(80 136 112)"/><ellipse cx="72" cy="130" rx="5" ry="9" fill="#2ECC71" transform="rotate(-60 72 130)"/><ellipse cx="64" cy="86" rx="5" ry="8" fill="#27AE60" transform="rotate(10 64 86)"/></svg></div>
+          <div class="menu-info"><h3>Margherita</h3><p>Tomato sauce, mozzarella, fresh basil</p><span class="menu-tag">Classic</span></div>
+        </article>
+        <article class="menu-item" aria-label="Pizza Diavola">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Diavola"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><circle cx="100" cy="100" r="73" fill="#D85A3A"/><circle cx="100" cy="63" r="7" fill="#922B21"/><circle cx="126" cy="74" r="8" fill="#A93B2C"/><circle cx="137" cy="100" r="7" fill="#922B21"/><circle cx="130" cy="126" r="8" fill="#A93B2C"/><circle cx="106" cy="138" r="7" fill="#922B21"/><circle cx="80" cy="135" r="8" fill="#A93B2C"/><circle cx="63" cy="118" r="7" fill="#922B21"/><circle cx="60" cy="92" r="8" fill="#A93B2C"/><circle cx="76" cy="70" r="7" fill="#922B21"/><circle cx="90" cy="85" r="5" fill="#E67E22"/><circle cx="115" cy="90" r="5" fill="#E67E22"/><circle cx="112" cy="115" r="5" fill="#E67E22"/><circle cx="87" cy="118" r="5" fill="#E67E22"/><circle cx="100" cy="100" r="4" fill="#E67E22"/><text x="96" y="106" font-size="14" fill="white" opacity=".6">🌶</text></svg></div>
+          <div class="menu-info"><h3>Diavola</h3><p>Spicy salami, tomato sauce, mozzarella, chili</p><span class="menu-tag">Spicy 🌶</span></div>
+        </article>
+        <article class="menu-item" aria-label="Pizza Quattro Stagioni">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Quattro Stagioni"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><clipPath id="qs-tl"><path d="M100,100 L100,27 A73,73 0 0,0 27,100 Z"/></clipPath><clipPath id="qs-tr"><path d="M100,100 L100,27 A73,73 0 0,1 173,100 Z"/></clipPath><clipPath id="qs-br"><path d="M100,100 L173,100 A73,73 0 0,1 100,173 Z"/></clipPath><clipPath id="qs-bl"><path d="M100,100 L27,100 A73,73 0 0,0 100,173 Z"/></clipPath><circle cx="100" cy="100" r="73" fill="#D85A3A" clip-path="url(#qs-tr)"/><circle cx="100" cy="100" r="73" fill="#7D6608" clip-path="url(#qs-br)"/><circle cx="100" cy="100" r="73" fill="#1E8449" clip-path="url(#qs-bl)"/><circle cx="100" cy="100" r="73" fill="#6E2F1A" clip-path="url(#qs-tl)"/><line x1="100" y1="27" x2="100" y2="173" stroke="#D4840E" stroke-width="3"/><line x1="27" y1="100" x2="173" y2="100" stroke="#D4840E" stroke-width="3"/><circle cx="130" cy="72" r="6" fill="#F1948A"/><circle cx="142" cy="85" r="5" fill="#F5B7B1"/><circle cx="68" cy="130" r="5" fill="#A9DFBF"/><circle cx="80" cy="142" r="4" fill="#82E0AA"/><circle cx="130" cy="130" r="7" fill="#D2B48C"/><circle cx="118" cy="142" r="5" fill="#C8A97A"/><circle cx="68" cy="68" r="6" fill="#922B21"/><circle cx="80" cy="55" r="5" fill="#A93B2C"/></svg></div>
+          <div class="menu-info"><h3>Quattro Stagioni</h3><p>Ham, mushrooms, artichokes, olives, mozzarella</p><span class="menu-tag">Popular</span></div>
+        </article>
+        <article class="menu-item" aria-label="Pizza Prosciutto e Funghi">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Prosciutto e Funghi"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><circle cx="100" cy="100" r="73" fill="#D85A3A"/><ellipse cx="85" cy="70" rx="13" ry="7" fill="#F1948A" transform="rotate(-30 85 70)"/><ellipse cx="118" cy="78" rx="14" ry="6" fill="#E8A0A0" transform="rotate(20 118 78)"/><ellipse cx="132" cy="110" rx="13" ry="7" fill="#F1948A" transform="rotate(-10 132 110)"/><ellipse cx="110" cy="136" rx="14" ry="6" fill="#E8A0A0" transform="rotate(40 110 136)"/><ellipse cx="76" cy="130" rx="13" ry="7" fill="#F1948A" transform="rotate(-20 76 130)"/><ellipse cx="62" cy="100" rx="12" ry="6" fill="#E8A0A0" transform="rotate(10 62 100)"/><circle cx="100" cy="78" r="8" fill="#A0722A"/><path d="M92,78 Q100,66 108,78 Q100,81 92,78Z" fill="#7B5720"/><circle cx="128" cy="98" r="8" fill="#A0722A"/><path d="M120,98 Q128,86 136,98 Q128,101 120,98Z" fill="#7B5720"/><circle cx="84" cy="118" r="7" fill="#A0722A"/><path d="M77,118 Q84,107 91,118 Q84,121 77,118Z" fill="#7B5720"/><circle cx="112" cy="125" r="7" fill="#A0722A"/><path d="M105,125 Q112,114 119,125 Q112,128 105,125Z" fill="#7B5720"/></svg></div>
+          <div class="menu-info"><h3>Prosciutto e Funghi</h3><p>Premium ham, mushrooms, mozzarella, oregano</p><span class="menu-tag">Favorite</span></div>
+        </article>
+        <article class="menu-item" aria-label="Pizza Capricciosa">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Capricciosa"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><circle cx="100" cy="100" r="73" fill="#D85A3A"/><ellipse cx="90" cy="72" rx="11" ry="8" fill="#F8C471" transform="rotate(-15 90 72)"/><circle cx="90" cy="68" r="4" fill="#FAD7A0"/><ellipse cx="122" cy="80" rx="11" ry="7" fill="#F8C471" transform="rotate(20 122 80)"/><circle cx="122" cy="76" r="4" fill="#FAD7A0"/><ellipse cx="128" cy="120" rx="10" ry="7" fill="#F8C471" transform="rotate(10 128 120)"/><circle cx="128" cy="116" r="4" fill="#FAD7A0"/><circle cx="68" cy="100" r="9" fill="#1A252F"/><circle cx="70" cy="97" r="3" fill="#2E4053"/><circle cx="132" cy="112" r="9" fill="#1A252F"/><circle cx="134" cy="109" r="3" fill="#2E4053"/><circle cx="100" cy="132" r="9" fill="#1A252F"/><circle cx="102" cy="129" r="3" fill="#2E4053"/><circle cx="78" cy="128" r="8" fill="#1A252F"/><circle cx="80" cy="125" r="3" fill="#2E4053"/><ellipse cx="108" cy="108" rx="11" ry="6" fill="#F1948A" transform="rotate(-10 108 108)"/><ellipse cx="82" cy="114" rx="10" ry="6" fill="#E8A0A0" transform="rotate(15 82 114)"/></svg></div>
+          <div class="menu-info"><h3>Capricciosa</h3><p>Ham, mushrooms, eggs, olives, mozzarella</p><span class="menu-tag">Classic</span></div>
+        </article>
+        <article class="menu-item" aria-label="Pizza Quattro Formaggi">
+          <div class="pizza-svg-wrap"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pizza Quattro Formaggi"><circle cx="100" cy="100" r="96" fill="#8B5E0A"/><circle cx="100" cy="100" r="90" fill="#D4840E"/><circle cx="100" cy="100" r="80" fill="#E8960F"/><circle cx="100" cy="100" r="73" fill="#FFF8DC"/><clipPath id="qf1"><path d="M100,100 L100,27 A73,73 0 0,1 173,100 Z"/></clipPath><clipPath id="qf2"><path d="M100,100 L173,100 A73,73 0 0,1 100,173 Z"/></clipPath><clipPath id="qf3"><path d="M100,100 L100,173 A73,73 0 0,1 27,100 Z"/></clipPath><clipPath id="qf4"><path d="M100,100 L27,100 A73,73 0 0,1 100,27 Z"/></clipPath><circle cx="100" cy="100" r="73" fill="#F9E4B7" clip-path="url(#qf1)"/><circle cx="100" cy="100" r="73" fill="#F0C060" clip-path="url(#qf2)"/><circle cx="100" cy="100" r="73" fill="#E8A030" clip-path="url(#qf3)"/><circle cx="100" cy="100" r="73" fill="#FAFAD2" clip-path="url(#qf4)"/><line x1="100" y1="27" x2="100" y2="173" stroke="#E8960F" stroke-width="2.5"/><line x1="27" y1="100" x2="173" y2="100" stroke="#E8960F" stroke-width="2.5"/><circle cx="100" cy="100" r="7" fill="#D4840E"/></svg></div>
+          <div class="menu-info"><h3>Quattro Formaggi</h3><p>Four cheeses and a smooth cream base</p><span class="menu-tag">Special</span></div>
+        </article>
+      </div>
+      <div class="menu-cta">
+        <p>Full menu available by phone or in the restaurant.</p>
+        <a href="tel:0767433043" class="btn btn-primary">Call for full menu</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section about-section" aria-labelledby="about-title">
+    <div class="container">
+      <h2 id="about-title" class="section-title">Why Bellagio?</h2>
+      <p class="section-subtitle">Quality you can see, flavor your guests remember.</p>
+      <div class="features-grid">
+        <div class="feature" aria-label="Fresh ingredients">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#27AE60" opacity=".15"/><path d="M24 10 Q30 18 24 26 Q18 18 24 10Z" fill="#27AE60"/><path d="M24 26 Q32 22 36 30 Q28 32 24 26Z" fill="#2ECC71"/><path d="M24 26 Q16 22 12 30 Q20 32 24 26Z" fill="#27AE60"/></svg>
+          </div>
+          <h3>Fresh ingredients</h3>
+          <p>Dough made daily, house-style sauce, and no shortcuts.</p>
+        </div>
+        <div class="feature" aria-label="Fast delivery">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#D4A843" opacity=".15"/><polygon points="10,24 28,12 28,20 38,20 38,28 28,28 28,36" fill="#D4A843"/></svg>
+          </div>
+          <h3>Fast delivery</h3>
+          <p>Orders arrive warm, reliable, and on time.</p>
+        </div>
+        <div class="feature" aria-label="Extended hours">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#3498DB" opacity=".15"/><circle cx="24" cy="24" r="14" fill="none" stroke="#3498DB" stroke-width="3"/><line x1="24" y1="14" x2="24" y2="24" stroke="#3498DB" stroke-width="3" stroke-linecap="round"/><line x1="24" y1="24" x2="32" y2="28" stroke="#D85A3A" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Open 10:00–23:00</h3>
+          <p>Open seven days a week, with hours you can adapt.</p>
+        </div>
+        <div class="feature" aria-label="Tasty recipes">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#D85A3A" opacity=".15"/><path d="M24 10 L27 20 H38 L29 26 L32 37 L24 30 L16 37 L19 26 L10 20 H21 Z" fill="#D85A3A"/></svg>
+          </div>
+          <h3>Tasty recipes</h3>
+          <p>Balanced combinations, golden crusts, and carefully selected ingredients.</p>
+        </div>
+        <div class="feature" aria-label="Central location">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#E67E22" opacity=".15"/><path d="M24 8 C18 8 13 13 13 19 C13 27 24 40 24 40 C24 40 35 27 35 19 C35 13 30 8 24 8Z" fill="#E67E22"/><circle cx="24" cy="19" r="5" fill="white"/></svg>
+          </div>
+          <h3>Central location</h3>
+          <p>123 Main Street — easy to find and simple to reach.</p>
+        </div>
+        <div class="feature" aria-label="Simple ordering">
+          <div class="feature-svg-wrap" aria-hidden="true">
+            <svg class="feature-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" fill="#9B59B6" opacity=".15"/><rect x="14" y="12" width="20" height="26" rx="4" fill="none" stroke="#9B59B6" stroke-width="3"/><circle cx="24" cy="33" r="2.5" fill="#9B59B6"/><line x1="18" y1="20" x2="30" y2="20" stroke="#9B59B6" stroke-width="2" stroke-linecap="round"/><line x1="18" y1="25" x2="27" y2="25" stroke="#9B59B6" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Simple ordering</h3>
+          <p>One quick call and the order is on its way. No apps, no friction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section reviews-section" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="demo-notice" role="note">⚠️ Demo reviews — replace with real customer testimonials.</div>
+      <h2 id="reviews-title" class="section-title">What customers say</h2>
+      <div class="reviews-grid">
+        <blockquote class="review" aria-label="Demo review 1">
+          <div class="review-stars" aria-label="5 stars"><span>★★★★★</span></div>
+          <p>Excellent pizza, warm delivery, and consistently friendly service.</p>
+          <footer>
+            <div class="reviewer-avatar" aria-hidden="true">A</div>
+            <cite>Alex M., loyal customer</cite>
+          </footer>
+          <div class="review-demo-tag" aria-hidden="true">DEMO</div>
+        </blockquote>
+        <blockquote class="review review-featured" aria-label="Demo review 2">
+          <div class="review-stars" aria-label="5 stars"><span>★★★★★</span></div>
+          <p>We order every Friday with the family. The pizza always arrives warm.</p>
+          <footer>
+            <div class="reviewer-avatar" aria-hidden="true">M</div>
+            <cite>Maria P., local family</cite>
+          </footer>
+          <div class="review-demo-tag" aria-hidden="true">DEMO</div>
+        </blockquote>
+        <blockquote class="review" aria-label="Demo review 3">
+          <div class="review-stars" aria-label="5 stars"><span>★★★★★</span></div>
+          <p>The dough stands out immediately. You can tell it is made with care.</p>
+          <footer>
+            <div class="reviewer-avatar" aria-hidden="true">C</div>
+            <cite>Chris T., regular guest</cite>
+          </footer>
+          <div class="review-demo-tag" aria-hidden="true">DEMO</div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+  <section class="section faq" aria-labelledby="faq-title">
+    <div class="container faq-container">
+      <h2 id="faq-title" class="section-title">Frequently asked questions</h2>
+      <details class="faq-item">
+        <summary>What is the delivery area?</summary>
+        <p>Delivery area can be customized for your restaurant. Add local details here.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How long does delivery take?</summary>
+        <p>Usually 30–45 minutes, depending on distance and order volume.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer vegetarian options?</summary>
+        <p>Yes. Add vegetarian, allergen, and special-diet details here.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What payment methods are accepted?</summary>
+        <p>Add cash, card, online payment, or delivery payment details here.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer dine-in seating?</summary>
+        <p>Yes. Add your dine-in address and daily opening hours here.</p>
+      </details>
+    </div>
+  </section>
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 id="contact-title" class="section-title">Contact &amp; Location</h2>
+        <p class="contact-intro">Phone orders, pickup, delivery, or dine-in. Replace these details with your restaurant information.</p>
+        <ul class="contact-list" aria-label="Contact information">
+          <li>
+            <div class="contact-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M24 6 C17 6 11 12 11 19 C11 29 24 42 24 42 C24 42 37 29 37 19 C37 12 31 6 24 6Z" fill="#D85A3A"/><circle cx="24" cy="19" r="6" fill="white"/></svg>
+            </div>
+            <div><strong>Address</strong><span>123 Main Street, Your City</span></div>
+          </li>
+          <li>
+            <div class="contact-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M10 14 C10 12 12 10 14 10 L18 10 L22 20 L18 23 C19 27 21 29 25 30 L28 26 L38 30 L38 34 C38 36 36 38 34 38 C20 38 10 28 10 14Z" fill="#D85A3A"/></svg>
+            </div>
+            <div><strong>Primary phone</strong><a href="tel:0767433043">0767 433 043</a></div>
+          </li>
+          <li>
+            <div class="contact-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M10 14 C10 12 12 10 14 10 L18 10 L22 20 L18 23 C19 27 21 29 25 30 L28 26 L38 30 L38 34 C38 36 36 38 34 38 C20 38 10 28 10 14Z" fill="#D4A843"/></svg>
+            </div>
+            <div><strong>Secondary phone</strong><a href="tel:0335418984">0335 418 984</a></div>
+          </li>
+          <li>
+            <div class="contact-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="14" fill="none" stroke="#D85A3A" stroke-width="3"/><line x1="24" y1="14" x2="24" y2="24" stroke="#D85A3A" stroke-width="3" stroke-linecap="round"/><line x1="24" y1="24" x2="32" y2="29" stroke="#D4A843" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Hours</strong><span>Monday–Sunday, 10:00–23:00</span></div>
+          </li>
+        </ul>
+        <div class="contact-actions">
+          <a href="tel:0767433043" class="btn btn-primary contact-primary-action">
+            <img src="assets/icons/phone.svg" alt="" aria-hidden="true" width="18" height="18" />Call now
+          </a>
+          <a href="https://wa.me/40767433043" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            <img src="assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="18" height="18" />WhatsApp
+          </a>
+          <a href="https://maps.google.com/?q=Str.+Vasile+Lupu+23+Barlad" class="btn btn-outline contact-map-link" target="_blank" rel="noopener noreferrer">Google Maps</a>
+          <a href="https://www.facebook.com/pages/Pizzeria-Bellagio-Barlad/313399862189279" class="btn btn-primary contact-facebook-action" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+      <div class="map-frame" aria-label="Google Maps location for Bellagio Pizzeria">
+        <iframe
+          title="Bellagio Pizzeria map"
+          src="https://www.google.com/maps?q=Str.%20Vasile%20Lupu%2023%20Barlad&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text">Bellagio</span>
+      <span class="logo-sub">Pizzeria Template</span>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="footer-copy">&copy; 2024 Bellagio Pizzeria. All rights reserved.</p>
+    <p class="footer-demo-note" role="note">
+      Template demo by <strong>Emanoil Studio</strong> &mdash; customize it for any pizzeria brand.
+    </p>
+  </div>
+</footer>
+
+<div class="floating-cta" aria-label="Quick call">
+  <a href="tel:0767433043" class="floating-btn" aria-label="Call 0767 433 043">
+    <img src="assets/icons/phone.svg" alt="Call" width="24" height="24" />
+  </a>
+  <div class="floating-pulse" aria-hidden="true"></div>
+</div>
+
+<div class="mobile-sticky-actions" aria-label="Quick mobile actions">
+  <a href="tel:0767433043" class="mobile-sticky-btn mobile-sticky-call">
+    <img src="assets/icons/phone.svg" alt="" aria-hidden="true" width="18" height="18" />
+    Call
+  </a>
+  <a href="https://wa.me/40767433043" class="mobile-sticky-btn mobile-sticky-whatsapp" target="_blank" rel="noopener noreferrer">
+    <img src="assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="18" height="18" />
+    WhatsApp
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
